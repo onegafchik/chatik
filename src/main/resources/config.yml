@@ -1,0 +1,27 @@
+# Chatik config
+
+radius: 250
+
+globalPrefix: "&f[&bGLOBAL&f] [&6{player}&f]: "
+localPrefix: "&f[&6{player}&f]: &7"
+noOneAroundMessage: "&cNo one heard you"
+
+hoverMessage: "Click to send a message"
+
+tell:
+  senderMessage: "&6You have been sent a message &4{player}&6."
+  recipientMessage: "&6You have received a message &4{player}&6: "
+  helpTitle: "Click to send a message"
+
+me: "&5*{player} "
+
+try:
+  prefix: "&f{player} "
+  goodResult: " &f[&aSuccessfully&f]"
+  badResult: " &f[&cUnsuccessfully&f]"
+
+errors:
+  hasNotName: "The player's name is missing"
+  hasNotMessage: "You cannot send an empty message"
+  equalNames: "You can't send a message to yourself"
+  notFound: "The player was not found"

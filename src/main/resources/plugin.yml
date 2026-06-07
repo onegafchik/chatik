@@ -1,0 +1,16 @@
+name: chatik
+version: 1.0
+
+main: io.github.onegafchik.chatik.Chatik
+api-version: '1.18'
+
+commands:
+  tell:
+    usage: /tell <nickname> <message>
+    description: Sending a private message
+  me:
+    usage: /me <message>
+    description: RP command
+  try:
+    usage: /try <message>
+    description: RP command
