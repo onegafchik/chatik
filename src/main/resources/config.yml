@@ -17,8 +17,8 @@ me: "&5*{player} "
 
 try:
   prefix: "&f{player} "
-  goodResult: " &f[&aSuccessfully&f]"
-  badResult: " &f[&cUnsuccessfully&f]"
+  goodResult: " &f[&aSuccess&f]"
+  badResult: " &f[&cUnsuccess&f]"
 
 errors:
   hasNotName: "The player's name is missing"

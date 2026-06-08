@@ -1,5 +1,6 @@
 name: chatik
 version: 1.0
+description: the best chat for smp and rp servers
 
 main: io.github.onegafchik.chatik.Chatik
 api-version: '1.18'
